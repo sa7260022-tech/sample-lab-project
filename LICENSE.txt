@@ -1,0 +1,94 @@
+SOFTWARE LICENSE AGREEMENT
+Medix Diagnostic Lab Management System
+Version 2.5.0 Professional Edition
+
+Copyright (c) 2026 Medix Software Solutions. All rights reserved.
+
+This Software License Agreement ("Agreement") is a legal agreement between you 
+(either an individual or a single entity) and Medix Software Solutions for the 
+software product identified above, which includes computer software and may 
+include associated media, printed materials, and "online" or electronic 
+documentation ("SOFTWARE PRODUCT").
+
+By installing, copying, or otherwise using the SOFTWARE PRODUCT, you agree to 
+be bound by the terms of this Agreement. If you do not agree to the terms of 
+this Agreement, do not install or use the SOFTWARE PRODUCT.
+
+1. GRANT OF LICENSE
+   Medix Software Solutions grants you the following rights:
+   
+   a) Installation and Use: You may install and use the SOFTWARE PRODUCT on 
+      a single computer or network for the purpose of operating a diagnostic 
+      laboratory or medical testing facility.
+   
+   b) Backup Copy: You may make one copy of the SOFTWARE PRODUCT solely for 
+      backup or archival purposes.
+
+2. RESTRICTIONS
+   You may NOT:
+   
+   a) Reverse engineer, decompile, or disassemble the SOFTWARE PRODUCT
+   b) Rent, lease, or lend the SOFTWARE PRODUCT
+   c) Transfer the SOFTWARE PRODUCT to third parties without written consent
+   d) Remove or modify any copyright notices or labels
+   e) Use the SOFTWARE PRODUCT for any illegal purposes
+
+3. TERMINATION
+   Without prejudice to any other rights, Medix Software Solutions may 
+   terminate this Agreement if you fail to comply with the terms and 
+   conditions. In such event, you must destroy all copies of the SOFTWARE 
+   PRODUCT.
+
+4. COPYRIGHT
+   All title and copyrights in and to the SOFTWARE PRODUCT (including but 
+   not limited to any images, photographs, animations, video, audio, music, 
+   text, and "applets" incorporated into the SOFTWARE PRODUCT) are owned by 
+   Medix Software Solutions or its suppliers.
+
+5. NO WARRANTIES
+   The SOFTWARE PRODUCT is provided "AS IS" without warranty of any kind. 
+   Medix Software Solutions disclaims all warranties, either express or 
+   implied, including but not limited to implied warranties of merchantability 
+   and fitness for a particular purpose.
+
+6. LIMITATION OF LIABILITY
+   In no event shall Medix Software Solutions be liable for any damages 
+   whatsoever (including, without limitation, damages for loss of business 
+   profits, business interruption, loss of business information, or any other 
+   pecuniary loss) arising out of the use or inability to use this SOFTWARE 
+   PRODUCT.
+
+7. DATA PRIVACY
+   a) All patient and laboratory data is stored locally on your computer
+   b) No data is transmitted to Medix Software Solutions or third parties
+   c) You are responsible for maintaining data security and backups
+   d) You must comply with all applicable healthcare privacy regulations 
+      (HIPAA, GDPR, etc.)
+
+8. MEDICAL DISCLAIMER
+   This SOFTWARE PRODUCT is a management tool and does NOT provide medical 
+   advice, diagnosis, or treatment. All medical decisions must be made by 
+   qualified healthcare professionals. Medix Software Solutions is not 
+   responsible for any medical decisions or outcomes.
+
+9. SUPPORT AND UPDATES
+   Technical support and software updates may be provided at the discretion 
+   of Medix Software Solutions. No guarantee of support or updates is implied.
+
+10. GOVERNING LAW
+    This Agreement shall be governed by the laws of the jurisdiction in which 
+    Medix Software Solutions operates.
+
+11. ENTIRE AGREEMENT
+    This Agreement constitutes the entire agreement between you and Medix 
+    Software Solutions and supersedes all prior agreements and understandings.
+
+CONTACT INFORMATION:
+--------------------
+Medix Software Solutions
+Email: support@medixsoftware.com
+Phone: +92 300 1234567
+Website: http://www.medixsoftware.com
+
+BY INSTALLING THIS SOFTWARE, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS 
+AGREEMENT, UNDERSTAND IT, AND AGREE TO BE BOUND BY ITS TERMS AND CONDITIONS.
